@@ -30,7 +30,7 @@ jobs:
         run: echo "version=$(node -p "require('./manifest.json').version")" >> $GITHUB_OUTPUT
 
       - name: Upload to Chrome Web Store
-        uses: mnao305/chrome-extension-upload@v5.0.0
+        uses: mnao305/chrome-extension-upload@v6.0.0
         with:
           file-path: dist/gcal-groups-v${{ steps.version.outputs.version }}.zip
           extension-id: ${{ secrets.CHROME_EXTENSION_ID }}
